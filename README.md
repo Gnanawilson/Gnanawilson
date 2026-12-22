@@ -139,13 +139,6 @@ Python fundamentals projects where I sharpened my programming basics — Hangman
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gnanawilson&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
 </p>
 
-### 🐍 Watch my contributions get eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gnanawilson/Gnanawilson/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gnanawilson/Gnanawilson/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Gnanawilson/Gnanawilson/output/github-snake.svg" />
-</picture>
 
 ---
 
