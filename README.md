@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=Gnana%20Wilson%20T&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20React%20%C2%B7%20AWS&descAlignY=60&descSize=17" alt="Gnana Wilson T banner" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2EA44F&center=true&vCenter=true&width=680&lines=Building+full-stack+apps+that+solve+real+problems;350%2B+LeetCode+problems+solved;Daily+Java+DSA+%26+GitHub+contributions;Open+to+SDE+internships+%26+opportunities" alt="Typing intro" /></a>
+</p>
+
 <h1 align="center">Hi 👋, I'm Gnana Wilson T</h1>
 <h3 align="center">Aspiring Software Engineer · Java · Spring Boot · React · AWS</h3>
 
@@ -50,6 +58,14 @@
 | [🐾 Pet Adoption](https://github.com/Gnanawilson/Pet_Adoption) | Browse pets, request adoptions and manage listings | React, Spring Boot, MySQL |
 | [☕ Java DSA Placement Prep](https://github.com/Gnanawilson/java-dsa-placement-prep) | My daily DSA practice — clean Java solutions with approach, complexity analysis and interview notes | Java |
 | [🌐 Portfolio Website](https://github.com/Gnanawilson/Gnanawilson.github.io) | My live portfolio with an interactive parking-slot demo and resume — [gnanawilson.github.io](https://gnanawilson.github.io) | HTML, CSS, JavaScript, GitHub Pages |
+
+### 📱 RentBook — App Preview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Gnanawilson/rentbook-landlord-app/main/docs/screenshots/01-dashboard.png" alt="RentBook dashboard" width="220" />
+  <img src="https://raw.githubusercontent.com/Gnanawilson/rentbook-landlord-app/main/docs/screenshots/03-collect-rent.png" alt="RentBook collect rent" width="220" />
+  <img src="https://raw.githubusercontent.com/Gnanawilson/rentbook-landlord-app/main/docs/screenshots/04-receipt.png" alt="RentBook rent receipt" width="220" />
+</p>
 
 ### 🎮 Also in my lab
 
@@ -114,6 +130,23 @@ Python fundamentals projects where I sharpened my programming basics — Hangman
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Gnanawilson&show_icons=true&locale=en&layout=compact&hide_border=true" alt="Gnana Wilson's top languages" />
 </p>
 
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Gnanawilson&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gnanawilson&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+</p>
+
+### 🐍 Watch my contributions get eaten
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gnanawilson/Gnanawilson/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gnanawilson/Gnanawilson/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Gnanawilson/Gnanawilson/output/github-snake.svg" />
+</picture>
+
 ---
 
 <p align="center">
@@ -121,4 +154,8 @@ Python fundamentals projects where I sharpened my programming basics — Hangman
   Thanks for visiting — explore my repositories, visit my
   <a href="https://gnanawilson.github.io">portfolio</a>, or say hi on
   <a href="https://www.linkedin.com/in/gnana-wilson-2a449a290">LinkedIn</a>! 👋
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="Footer wave" />
 </p>
